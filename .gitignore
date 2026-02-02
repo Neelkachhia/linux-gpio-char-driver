@@ -1,0 +1,16 @@
+# Kernel build artifacts
+driver/*.o
+driver/*.ko
+driver/*.mod*
+driver/modules.order
+driver/Module.symvers
+
+# User binaries
+user/test_gpio
+
+# Editor files
+*.swp
+*.swo
+
+# OS files
+.DS_Store
